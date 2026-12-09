@@ -1,0 +1,44 @@
+{
+  "name": "@wonzt/pe-info",
+  "version": "0.1.0",
+  "description": "Static PE (MZ/PE32/PE32+) header inspector: sections, entry, image base, imports, section entropy. No execution.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "pe-info": "bin/pe-info.mjs"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "bin/pe-info.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/pe-info.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "wonzt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shichen521/pe-info.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "pe",
+    "windows",
+    "malware-analysis",
+    "reverse-engineering",
+    "entropy"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/shichen521/pe-info#readme",
+  "bugs": {
+    "url": "https://github.com/shichen521/pe-info/issues"
+  }
+}
